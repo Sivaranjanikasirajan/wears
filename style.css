@@ -1,0 +1,111 @@
+/* body {
+  background-image: url('images/background.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+} */
+
+.navigation-bar{
+  color: azure;
+  background-color: rgb(2, 14, 36);
+  padding: 8px;
+  margin: -5px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+h3{
+  letter-spacing: 15px;
+  font-family:Verdana, Geneva, Tahoma, sans-serif ;
+  }  
+}
+.navigation-tools{
+  gap: 60px;
+  display: flex;
+a{
+  text-decoration: none;
+  color: white;
+}
+}
+.home-section{
+  display: flex;
+  margin-top: 20px;
+img{
+  border-radius: 30px;
+  box-shadow: 20px 20px 80px 20px;
+}
+}
+
+.content-div{
+text-align: center;
+h1{
+  letter-spacing: 20px;
+  background-color: antiquewhite;
+  display: inline-block;
+  border-radius: 10px;
+  padding-left: 20px;
+}
+
+}
+.types-container{
+  display: flex;
+  position: relative;
+  bottom: 350px;
+  gap: 20px;
+  text-align: center;
+  padding-left: 70px;
+img{
+  border-radius: 50%;
+  box-shadow: 10px 10px 30px 10px rgba(0, 0, 0, 0.664);
+  }
+
+button{
+  background-color: rgb(3, 3, 78);
+  border: none;
+  border-radius: 20px;
+  padding: 10px;
+  }
+a{
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  }
+}
+.types-container{ button:hover{ 
+  padding: 13px;
+}
+img:hover{
+ padding: 2px;
+}
+}
+
+ /* mens wear section */
+
+ .header-section{
+  text-align: center;
+ }
+.main-container{
+  display: flex;
+ gap: 70px ;
+ padding-left: 150px;
+ text-align: center;
+ padding-top: 50px;
+
+ 
+}
+.sub-container{
+  border: 2px solid rgba(128, 128, 128, 0.667);
+  
+
+  
+}
+.footer-content{
+position: relative;
+top: 90px;
+
+}
+ 
+
+
+
+
+
